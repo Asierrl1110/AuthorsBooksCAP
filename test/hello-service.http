@@ -1,0 +1,4 @@
+@baseURL = http://localhost:4004/odata/v4
+
+
+GET {{baseURL}}/hello/sayHello(name='World')
